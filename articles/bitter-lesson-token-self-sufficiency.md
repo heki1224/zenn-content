@@ -8,7 +8,7 @@ published: true
 
 Rich Suttonの「The Bitter Lesson」を読み直していました。2019年の短いエッセイです。
 
-https://www.incompleteideas.net/IncIdeas/BitterLesson.html
+http://www.incompleteideas.net/IncIdeas/BitterLesson.html
 
 主張はシンプルで、人間の知識をシステムに埋め込む方法は短期的には効くけれど、長期的には計算をスケールさせる汎用的な方法に負ける、というものでした。チェス、囲碁、音声認識、画像認識と、例が並びます。
 
